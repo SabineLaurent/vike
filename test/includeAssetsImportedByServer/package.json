@@ -5,7 +5,7 @@
     "preview": "vike build && vike preview"
   },
   "dependencies": {
-    "vite": "^6.3.2",
+    "vite": "^5.4.19",
     "vike": "0.4.230"
   },
   "type": "module"

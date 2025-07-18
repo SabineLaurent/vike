@@ -8,7 +8,7 @@
     "@vitejs/plugin-vue": "^5.2.1",
     "@vue/compiler-sfc": "^3.2.47",
     "@vue/server-renderer": "^3.2.47",
-    "vite": "^6.3.2",
+    "vite": "^5.4.19",
     "vike": "0.4.230",
     "vue": "^3.2.47"
   },
