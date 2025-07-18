@@ -10,7 +10,7 @@
     "@vue/compiler-sfc": "^3.5.13",
     "@vue/server-renderer": "^3.5.13",
     "cross-env": "^7.0.3",
-    "vite": "^6.3.5",
+    "vite": "^5.4.19",
     "vike": "0.4.230",
     "vue": "^3.5.13",
     "wrangler": "^4.14.4"

@@ -257,7 +257,7 @@
     "react-streaming": "^0.4.2",
     "rimraf": "^5.0.5",
     "typescript": "^5.8.3",
-    "vite": "^6.3.2"
+    "vite": "^5.4.19"
   },
   "scripts": {
     "dev": "tsc --watch",
