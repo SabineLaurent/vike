@@ -10,13 +10,13 @@
     "compression": "^1.8.0",
     "cross-env": "^7.0.3",
     "express": "^5.1.0",
-    "node-fetch": "^2.6.9",
+    "node-fetch": "^2.6.7",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-streaming": "^0.4.2",
-    "vite": "^6.3.5",
+    "vite": "^5.4.21",
     "vike": "0.4.230",
-    "wrangler": "^4.14.4"
+    "wrangler": "^3.114.17"
   },
   "type": "module"
 }

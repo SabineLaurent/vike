@@ -7,14 +7,14 @@
     "test": "tsc --noEmit"
   },
   "dependencies": {
-    "node-fetch": "^3.3.2",
+    "node-fetch": "^2.6.7",
     "solid-js": "^1.9.5",
     "vike": "0.4.230",
     "vike-solid": "^0.7.9"
   },
   "devDependencies": {
     "typescript": "^5.8.2",
-    "vite": "^6.2.1"
+    "vite": "^5.4.21"
   },
   "type": "module"
 }
