@@ -10,7 +10,7 @@
     "react-dom": "^19.1.0",
     "vike": "0.4.230",
     "vike-react": "^0.5.12",
-    "vite": "^6.3.2"
+    "vite": "^6.4.2"
   },
   "type": "module"
 }
